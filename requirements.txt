@@ -1,0 +1,17 @@
+opencv-python
+python-dotenv
+groq
+langchain-google-genai
+langgraph
+
+# speech to text
+speechrecognition
+pydub
+pyaudio
+
+# speech to text
+elevenlabs
+gtts
+
+# ui
+gradio
